@@ -39,6 +39,11 @@ This repository (`baseball-lineup-helper.github.io`) is the marketing site for *
 3. Confirm custom domain `baseballlineup.app` (see `CNAME`).
 4. Paste Privacy and Support URLs into App Store Connect.
 
-## After store approval
+## Store links
 
-Replace the “coming soon” buttons in `download.html` with real App Store and Google Play URLs.
+| Platform | Status | URL |
+|---|---|---|
+| App Store (iOS) | Live | https://apps.apple.com/app/baseball-lineup-manager/id6794911525 |
+| Google Play | Coming soon | — |
+
+When Android ships, replace the “coming soon” button in `download.html` with the Google Play URL.
